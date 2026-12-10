@@ -179,7 +179,7 @@
 <script>
   // enlaces: rellenar cuando existan (la ficha de Google Play y la cuenta de TikTok)
   const PLAY = '';            // p. ej. https://play.google.com/store/apps/details?id=es.quillo.taxi
-  const TIKTOK = '';          // p. ej. https://www.tiktok.com/@quillotaxi
+  const TIKTOK = 'https://www.tiktok.com/@quillotaxi';        // p. ej. https://www.tiktok.com/@quillotaxi
   if (PLAY) for (const [b, t] of [['bPlay', 'tPlay'], ['bPlay2', 'tPlay2']]) { const a = document.getElementById(b); a.href = PLAY; a.removeAttribute('aria-disabled'); document.getElementById(t).textContent = 'Descárgalo en Google Play'; }
   else for (const b of ['bPlay', 'bPlay2']) document.getElementById(b).addEventListener('click', (e) => e.preventDefault());
   if (TIKTOK) for (const b of ['bTikTok', 'bTikTok2']) { const a = document.getElementById(b); a.href = TIKTOK; a.hidden = false; a.target = '_blank'; a.rel = 'noopener'; }
